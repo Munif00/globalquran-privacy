@@ -4,43 +4,171 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Global Quran — Privacy Policy</title>
-<meta name="description" content="Privacy policy for Global Quran, a free volunteer-developed Quran and Islamic companion app.">
+<meta name="description" content="Privacy policy for Global Quran, a free, independent Quran and prayer companion app for Android. No account, no ads, no analytics, no tracking.">
 <style>
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.65;max-width:820px;margin:0 auto;padding:24px;color:#202124}
-h1,h2{line-height:1.25}h1{color:#176b48}a{color:#176b48}header{border-bottom:1px solid #ddd;margin-bottom:24px;padding-bottom:12px}
+  :root {
+    --bg: #f3f6f4;
+    --surface: #ffffff;
+    --ink: #15241d;
+    --muted: #4a5b53;
+    --line: #d5ded9;
+    --green: #1d6a4e;
+    --gold: #a97c1f;
+    --soft: #e6f0ea;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0e1814;
+      --surface: #14221c;
+      --ink: #e5eee8;
+      --muted: #a3b5ab;
+      --line: #284036;
+      --green: #55bd90;
+      --gold: #d6ad58;
+      --soft: #183228;
+      color-scheme: dark;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  header { border-left: 4px solid var(--gold); padding-left: 1rem; margin-bottom: 2rem; }
+  h1, h2 { font-family: Georgia, "Iowan Old Style", "Palatino Linotype", "Times New Roman", serif; font-weight: 700; line-height: 1.25; }
+  h1 { font-size: 2rem; margin: 0 0 .4rem; }
+  h2 { font-size: 1.35rem; margin: 2.4rem 0 .6rem; color: var(--green); }
+  p { margin: .6rem 0; }
+  .meta { color: var(--muted); font-size: .95rem; margin: 0; }
+  .glance {
+    background: var(--soft);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 1.1rem 1.25rem;
+  }
+  .glance h2 { margin-top: 0; }
+  ul { padding-left: 1.2rem; margin: .5rem 0; }
+  li { margin: .35rem 0; }
+  a { color: var(--green); text-underline-offset: 3px; }
+  a:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 2px; }
+  .scroll { overflow-x: auto; margin: .8rem 0; border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+  table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: .95rem; }
+  th, td { text-align: left; vertical-align: top; padding: .65rem .85rem; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; background: var(--soft); }
+  tr:last-child td { border-bottom: 0; }
+  code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .88em; word-break: break-word; }
+  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
 </style>
 </head>
 <body>
-<header><h1>Global Quran — Privacy Policy</h1><p><strong>Version:</strong> 2.2.2 · <strong>Last updated:</strong> November 28, 2026</p></header>
-<p>Global Quran is a free, independent, volunteer-developed application. It does not require an account and does not include advertising, analytics, or tracking.</p>
+<div class="wrap">
+
+<header>
+  <h1>Global Quran — Privacy Policy</h1>
+  <p class="meta">App version 2.2.3 · Last updated: November 30, 2026</p>
+</header>
+
+<main>
+
+<section class="glance" aria-labelledby="glance">
+  <h2 id="glance">In short</h2>
+  <ul>
+    <li>No account is needed, and the app does not ask for your name, email or phone number.</li>
+    <li>No advertising, no analytics and no tracking tools are included in the app.</li>
+    <li>Your bookmarks, notes, downloads, settings and optional profile stay on your device.</li>
+    <li>Location is used only when you choose a feature that needs it, and you can pick a city by hand instead.</li>
+    <li>The app connects to a small set of public services to fetch Quran text, translations, audio and prayer times. They are listed below.</li>
+  </ul>
+</section>
+
+<h2>Who is behind the app</h2>
+<p>Global Quran is a free, independent app made by a volunteer developer. The app’s Android package name is <code>com.globalquran.app</code>. For any privacy question, write to <a href="mailto:mr.wedy.ron@gmail.com">mr.wedy.ron@gmail.com</a>.</p>
+
 <h2>Information stored on your device</h2>
-<p>The app stores app preferences and content locally, including downloaded Quran translations and audio, imported files, reading position, bookmarks and notes, language and reader preferences, prayer settings, saved locations, reminder preferences, and download queue information. This data is not uploaded as a user profile. Clearing app storage or uninstalling the app removes locally stored app data.</p>
-<h2>Location</h2>
-<p>Location access is requested only when you choose a feature that needs it, such as prayer times using your current location or Qibla. You may deny location permission and use manual location selection where available.</p>
-<p>When you request prayer times using a location, the location coordinates may be sent to the service used to calculate or retrieve those prayer times. Qibla direction is calculated on your device from location coordinates; compass sensor readings are processed on-device and are not sent to our server.</p>
-<h2>Network services</h2>
-<p>When you use online features, the app may connect to public services to retrieve Quran text and translations, audio recitations, prayer times, Adhan audio, or geocoding/search results. Requests may include the selected translation, reciter/audio identifier, verse or surah, date, chosen location coordinates, prayer calculation settings, search text, or coordinates needed for a geocoding request.</p>
-<p>The app does not send an account identity with these requests because it has no account system. Third-party providers operate under their own privacy policies and server practices.</p>
+<p>The app saves the following on your device only. It is not uploaded to the developer or to any account, because the app has no account system.</p>
 <ul>
-<li>QuranEnc — Quran text, translations, translation catalog and related audio/downloads.</li>
-<li>EveryAyah — Quran recitation audio.</li>
-<li>AlAdhan — prayer-time calculations/fallback and Adhan audio.</li>
-<li>JAKIM e-Solat — Malaysian prayer-time data.</li>
-<li>Nominatim and BigDataCloud — location search and reverse geocoding.</li>
+  <li>Downloaded Quran translations, recitation audio, translation narration audio and Adhan recordings.</li>
+  <li>Files you import into the library, such as PDF, EPUB, text or database files.</li>
+  <li>Your reading position, bookmarks and the notes you attach to them.</li>
+  <li>Interface language, text size, theme and other reader preferences.</li>
+  <li>Prayer settings: chosen locations, calculation method, Asr school and minute adjustments.</li>
+  <li>Adhan reminder choices (selected muezzin, volume, quiet hours) and the reminder schedule.</li>
+  <li>Your optional local profile: a display name and either built-in artwork or a photo you choose. The profile screen states that nothing is uploaded.</li>
+  <li>Download queue information.</li>
 </ul>
-<p>Service availability and providers may change as the app is maintained.</p>
-<h2>Notifications</h2>
-<p>If you enable prayer or Adhan reminders, the Android app schedules local notifications on your device. No push-notification delivery service is used for these reminders.</p>
-<h2>Cookies, advertising and analytics</h2>
-<p>Global Quran does not include advertising, analytics, tracking technologies, or an account-based profile.</p>
-<h2>Children's privacy</h2>
-<p>The app is not designed to collect personal information from children. It does not require account registration and does not intentionally collect personal data from users.</p>
-<h2>Data deletion</h2>
-<p>Locally stored information can be removed by clearing the app's storage in device settings or using the app's reset option, where available. Uninstalling the app also removes its locally stored data. Anonymous service/server caches, where used, may expire or be cleared by the service operator.</p>
+<p>Clearing the app’s storage or uninstalling the app removes this data.</p>
+
+<h2>Location</h2>
+<p>The app asks for location permission only when you use a feature that needs it, such as “use my location” for prayer times or the Qibla compass. You can deny the permission and choose a city manually instead; the app remains usable.</p>
+<ul>
+  <li><strong>Prayer times:</strong> when you request times for a location, the coordinates of that location (your device location or the city you chose) may be sent to the service that calculates or supplies the times.</li>
+  <li><strong>Qibla:</strong> the direction is calculated on your device. Compass and motion sensor readings are processed on the device and are not sent anywhere.</li>
+  <li><strong>Android location services:</strong> to read your device location, the app may use Android’s location services, including Google Play Services where available. That part is governed by Google’s own privacy policy.</li>
+</ul>
+
+<h2>Public services the app connects to</h2>
+<p>When you are online, the app contacts the services below directly. Requests contain only what the feature needs. No account identity is attached, because there is none.</p>
+<div class="scroll" role="region" aria-label="Services table" tabindex="0">
+<table>
+  <thead><tr><th>Service</th><th>Used for</th><th>What a request may contain</th></tr></thead>
+  <tbody>
+    <tr><td>QuranEnc (quranenc.com, d.quranenc.com)</td><td>Quran text, translation catalog, translations, translation narration audio, offline translation downloads</td><td>Translation identifier, surah and ayah numbers, language code</td></tr>
+    <tr><td>EveryAyah (everyayah.com)</td><td>Quran recitation audio</td><td>Reciter identifier, surah and ayah numbers</td></tr>
+    <tr><td>AlAdhan (aladhan.com, cdn.aladhan.com)</td><td>Prayer times (fallback source) and Adhan recordings</td><td>Coordinates of the chosen location, calculation method and date for prayer times; nothing personal for Adhan files</td></tr>
+    <tr><td>JAKIM e-Solat</td><td>Official prayer times for Malaysia</td><td>Zone code and year</td></tr>
+    <tr><td>Nominatim (OpenStreetMap) and BigDataCloud</td><td>City search and reverse geocoding</td><td>The text you search for, or the coordinates you ask to look up</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Like any internet connection, these requests reveal your device’s IP address to the service that receives them. The developer does not receive or store these requests. Each provider handles its own server logs under its own privacy policy, and providers may change as the app is maintained.</p>
+
+<h2>Permissions the app requests</h2>
+<div class="scroll" role="region" aria-label="Permissions table" tabindex="0">
+<table>
+  <thead><tr><th>Android permission</th><th>Why it is needed</th></tr></thead>
+  <tbody>
+    <tr><td><code>INTERNET</code></td><td>To fetch Quran text, translations, audio and prayer times from the services above.</td></tr>
+    <tr><td><code>ACCESS_COARSE_LOCATION</code>, <code>ACCESS_FINE_LOCATION</code></td><td>Optional. Only for “use my location” in prayer times and Qibla.</td></tr>
+    <tr><td><code>POST_NOTIFICATIONS</code></td><td>To show Adhan reminder notifications, requested when you turn reminders on.</td></tr>
+    <tr><td><code>SCHEDULE_EXACT_ALARM</code></td><td>To fire reminders at the exact prayer time.</td></tr>
+    <tr><td><code>RECEIVE_BOOT_COMPLETED</code></td><td>To restore scheduled reminders after the device restarts.</td></tr>
+    <tr><td><code>FOREGROUND_SERVICE</code>, <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>, <code>WAKE_LOCK</code></td><td>To keep Adhan and Quran audio playing reliably when the screen is off or the app is in the background.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<h2>Notifications and reminders</h2>
+<p>If you enable prayer or Adhan reminders, the Android app schedules them locally with the system alarm. No push-notification service is used, and nothing is sent to anyone in order to deliver a reminder.</p>
+
+<h2>Advertising, analytics and tracking</h2>
+<p>Global Quran contains no advertising, no analytics or crash-reporting tools, no cookies and no tracking technologies. The developer does not sell or share personal information, because the app does not collect it.</p>
+
+<h2>Children’s privacy</h2>
+<p>The app does not require registration and does not knowingly collect personal information from anyone, including children.</p>
+
+<h2>Deleting your data</h2>
+<p>You are in control of the data the app keeps. Remove downloads from the Library, clear the app’s storage in your device settings, or uninstall the app to delete everything stored locally. Data held by the public services above is outside the developer’s control; see their own policies.</p>
+
+<h2>Your rights</h2>
+<p>Because the developer holds no personal data about you, there is nothing to access, correct or delete on the developer’s side. If you have a question or a request about privacy, contact the email address below and you will get a reply.</p>
+
 <h2>Changes to this policy</h2>
-<p>This policy may be updated if app features, data practices, or service providers change. The updated date and version will be shown above.</p>
+<p>If the app’s features, data practices or service providers change, this page will be updated and the version and date at the top will change with it.</p>
+
 <h2>Contact</h2>
-<p>For privacy questions, contact the app maintainer:</p>
-<p><strong>Email:</strong> <em>[ADD A PUBLIC CONTACT EMAIL BEFORE PUBLISHING]</em></p>
+<p>Email: <a href="mailto:mr.wedy.ron@gmail.com">mr.wedy.ron@gmail.com</a></p>
+
+</main>
+
+<footer>
+  <p>Global Quran · Privacy policy for app version 2.2.3 · Updated November 30, 2026</p>
+</footer>
+
+</div>
 </body>
 </html>
